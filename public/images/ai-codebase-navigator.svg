@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad-ai-codebase-navigator" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#12121b"/>
+    </linearGradient>
+    <linearGradient id="accent-ai-codebase-navigator" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#grad-ai-codebase-navigator)"/>
+  
+  <!-- Grid pattern -->
+  <defs>
+    <pattern id="grid-ai-codebase-navigator" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grid-ai-codebase-navigator)" opacity="0.6"/>
+  
+  <!-- Accent glow -->
+  <ellipse cx="600" cy="400" rx="400" ry="300" fill="url(#accent-ai-codebase-navigator)" filter="blur(80px)"/>
+  
+  <!-- Center card -->
+  <rect x="350" y="250" width="500" height="300" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  
+  <!-- Icon -->
+  <circle cx="600" cy="360" r="50" fill="#8b5cf6" opacity="0.15"/>
+  <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" transform="translate(575, 335)" fill="#8b5cf6" stroke="none"/>
+  
+  <!-- Text -->
+  <text x="600" y="460" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="700" fill="white" text-anchor="middle">AI Codebase Navigator</text>
+  <text x="600" y="490" font-family="Inter, system-ui, sans-serif" font-size="16" fill="rgba(203,213,225,0.7)" text-anchor="middle">Repository Explorer</text>
+  
+  <!-- Placeholder badge -->
+  <rect x="510" y="175" width="180" height="32" rx="16" fill="rgba(139,92,246,0.15)" stroke="rgba(139,92,246,0.3)" stroke-width="1"/>
+  <text x="600" y="197" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="rgba(139,92,246,0.9)" text-anchor="middle" letter-spacing="1.5">PLACEHOLDER</text>
+  
+  <!-- Bottom instruction -->
+  <text x="600" y="640" font-family="Inter, system-ui, sans-serif" font-size="13" fill="rgba(148,163,184,0.5)" text-anchor="middle">Replace with actual project screenshot in public/images/ai-codebase-navigator.png</text>
+</svg>

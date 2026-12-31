@@ -1,0 +1,19 @@
+# Project Screenshots
+
+Replace these placeholder images with your actual project screenshots.
+
+Recommended specifications:
+- Format: PNG or JPG
+- Dimensions: 1200×800px (3:2 aspect ratio) or higher
+- File size: Under 500KB (optimized for web)
+
+Current placeholders:
+- golocal.png → GoLocal: Voice-Enabled Ride Booking Platform
+- airbnb-clone.png → Airbnb Clone
+- ai-codebase-navigator.png → AI Codebase Navigator
+- dentist-booking.png → Dentist Appointment Booking System
+
+To replace:
+1. Drop your screenshot into this folder
+2. Keep the same filename OR update the `image` path in src/data/content.js
+3. The changes will appear immediately (hot reload)
